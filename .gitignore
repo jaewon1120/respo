@@ -1,0 +1,30 @@
+# --- Backend (Python/uv) ---
+Backend/.venv/
+Backend/__pycache__/
+**/__pycache__/
+*.py[cod]
+Backend/.pytest_cache/
+Backend/data/*.db
+Backend/data/*.db-journal
+
+# --- Frontend (Node/npm) ---
+Frontend/node_modules/
+Frontend/dist/
+
+# --- Nginx (로그/PID/임시파일은 실행 시 생성됨) ---
+logs/
+nginx/logs/
+nginx/temp/
+nginx/certs/
+
+# --- 환경 변수 ---
+.env
+.env.local
+Backend/.env
+Frontend/.env.local
+
+# --- OS / 에디터 ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

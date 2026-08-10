@@ -1,0 +1,39 @@
+[tools]
+python = "3.13"
+node = "24.18.0"
+
+[tasks.be]
+description = "백엔드 실행 (uvicorn)"
+run = "\"C:/Program Files/Git/bin/bash.exe\" scripts/dev.sh start-backend"
+
+[tasks.fe]
+description = "프론트엔드 개발 서버 실행 (vite)"
+run = "\"C:/Program Files/Git/bin/bash.exe\" scripts/dev.sh start-frontend"
+
+[tasks.nginx-dev]
+description = "Nginx 개발 서버 실행 (8080 → vite/uvicorn 프록시)"
+run = "\"C:/Program Files/Git/bin/bash.exe\" scripts/dev.sh start-nginx"
+
+[tasks.dev]
+description = "Backend+Frontend+Nginx 전체 기동"
+run = "\"C:/Program Files/Git/bin/bash.exe\" scripts/dev.sh start"
+
+[tasks.dev-stop]
+description = "Backend+Frontend+Nginx 전체 종료"
+run = "\"C:/Program Files/Git/bin/bash.exe\" scripts/dev.sh stop"
+
+[tasks.dev-status]
+description = "Backend+Frontend+Nginx 실행 상태 확인"
+run = "\"C:/Program Files/Git/bin/bash.exe\" scripts/dev.sh status"
+
+[tasks.dev-restart]
+description = "Backend+Frontend+Nginx 전체 재기동"
+run = "\"C:/Program Files/Git/bin/bash.exe\" scripts/dev.sh restart"
+
+[tasks.dev-logs]
+description = "Backend+Frontend+Nginx 로그 최근 내용 보기"
+run = "\"C:/Program Files/Git/bin/bash.exe\" scripts/dev.sh logs"
+
+[tasks.dev-logs-f]
+description = "Backend+Frontend+Nginx 로그 실시간 추적 (tail -f)"
+run = "\"C:/Program Files/Git/bin/bash.exe\" scripts/dev.sh logs -f"
